@@ -1,0 +1,12 @@
+# personal data - never commit faces or access logs
+data/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# local Kaggle downloads / test outputs
+kaggle/output/
+*_checked.jpg
+*_result.jpg
